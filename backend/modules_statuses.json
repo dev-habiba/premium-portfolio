@@ -1,0 +1,6 @@
+{
+    "Authentication": true,
+    "Core": true,
+    "Portfolio": true,
+    "Frontend": true
+}
