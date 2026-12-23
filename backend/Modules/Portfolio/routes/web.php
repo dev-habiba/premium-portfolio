@@ -6,6 +6,7 @@ use Modules\Portfolio\Http\Controllers\ProjectCategoryController;
 use Modules\Portfolio\Http\Controllers\SkillController;
 use Modules\Portfolio\Http\Controllers\ProjectController;
 use Modules\Portfolio\Http\Controllers\ExperienceController;
+use Modules\Portfolio\Http\Controllers\EducationController;
 use Modules\Portfolio\Http\Controllers\ServiceController;
 use Modules\Portfolio\Http\Controllers\TestimonialController;
 use Modules\Portfolio\Http\Controllers\AchievementController;
