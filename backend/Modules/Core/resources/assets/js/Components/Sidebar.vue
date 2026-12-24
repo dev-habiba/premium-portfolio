@@ -64,7 +64,7 @@
             icon: 'fa-solid fa-award align-middle', // Menu Icon
             route: 'achievements.index', // Route Name
         },
-
+        
 
 
 
@@ -75,10 +75,28 @@
             type: 'title',
         },
         {
-            name: 'News Manage', // Menu Name
-            icon: 'fa-regular fa-file-lines align-middle', // Menu Icon
-            route: 'news.index', // Route Name
+            name: 'Pages Manage', // Menu Name
+            icon: 'fa-solid fa-file-lines align-middle', // Menu Icon
+            route: 'pages.index', // Route Name
         },
+        {
+            name: 'Blog Categories', // Menu Name
+            icon: 'fa-solid fa-folder-open align-middle', // Menu Icon
+            route: 'blog_categories.index', // Route Name
+        },
+        {
+            name: 'Tags Manage', // Menu Name
+            icon: 'fa-solid fa-tags align-middle', // Menu Icon
+            route: 'tags.index', // Route Name
+        },
+        {
+            name: 'Blog Posts Manage', // Menu Name
+            icon: 'fa-solid fa-newspaper align-middle', // Menu Icon
+            route: 'blog_posts.index', // Route Name
+        },
+
+
+
 
         // Settings Section
         {
