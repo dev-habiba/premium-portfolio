@@ -6,12 +6,13 @@ import (
 	"go.laravel.com/routing"
 	"go.laravel.com/web"
 
-	projectHandler "app/handlers/project"
+	projectModuleRoutes "app/modules/project/routes"
 )
 
 func API(route *routing.Router, cfg *config.Config) {
 	route.Get("/version", version)
-	route.Get("/projects", projectHandler.Index)
+
+	projectModuleRoutes.API(route, cfg)
 }
 
 func version(*web.Request) *web.Response {
