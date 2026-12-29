@@ -79,22 +79,20 @@
             icon: 'fa-solid fa-file-lines align-middle', // Menu Icon
             route: 'pages.index', // Route Name
         },
-        {
-            name: 'Blog Categories', // Menu Name
-            icon: 'fa-solid fa-folder-open align-middle', // Menu Icon
-            route: 'blog_categories.index', // Route Name
-        },
-        {
-            name: 'Tags Manage', // Menu Name
-            icon: 'fa-solid fa-tags align-middle', // Menu Icon
-            route: 'tags.index', // Route Name
-        },
-        {
-            name: 'Blog Posts Manage', // Menu Name
-            icon: 'fa-solid fa-newspaper align-middle', // Menu Icon
-            route: 'blog_posts.index', // Route Name
-        },
 
+
+
+        // Blog Section
+        {
+            name: 'Blog', // Menu Name
+            icon: 'fa-solid fa-blog align-middle', // Menu Icon
+            id: 'sidebarBlogLevel', // Main collapse id
+            children: [
+                { name: 'Blog Categories', route: 'blog_categories.index' }, // Sub menu name and route Name
+                { name: 'Tags Manage', route: 'tags.index' }, // Sub menu name and route Name
+                { name: 'Blog Posts Manage', route: 'blog_posts.index' }, // Sub menu name and route Name
+            ]
+        },
 
 
 
